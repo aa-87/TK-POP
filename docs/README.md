@@ -14,7 +14,7 @@ OnBeforeGet(data)
 	q
 	;
 Map
-		 ; FieldName					Global		Delimiter  Piece	Index1		Index2		Index3
+		 ; FieldName							Global		Delimiter  Piece	Index1		Index2		Index3
 	 ; -------------------						------		---------  -----	------		------		------	
 	 ; Account							^PTG			:	     1		ACCOUNT
 	 ; Patient							^PTG			:	     2		ACCOUNT	
