@@ -1,6 +1,36 @@
 ### AA-TABLES built on top of TK-POP (https://pattersongray.com/docs/TOOLKIT2.HTM)
 ![](https://github.com/aa-87/TK-POP/blob/main/docs/TK-POP.gif)
+### AA-TANLES (I was a VCA.ORG employee while developing, ran it thru the entire ANTRIM Database, no isues!)
+```
+ZAA01D03
+	;
+	;^PTG(100)="100:1:AHMED:ABDELRAZEK:355 EUCLID AVE:YOUNGSTOWN:OHIO:44506"
+	;
+	Q
+	;
+OnBeforeGet(data)
+	i $g(data("ACCOUNT"))="" s %ZAUT1STATUS="0`ACCOUNT number is required [ACCOUNT]" q
+	i '$d(^PTG(data("ACCOUNT"))) s %ZAUT1STATUS="0`No patient demographics data for "_data("ACCOUNT") q
+	q
+	;
+Map
+		 ; FieldName					Global		Delimiter  Piece	Index1		Index2		Index3
+	 ; -------------------				------		---------  -----	------		------		------	
+	 ; Account							^PTG			:	     1		ACCOUNT
+	 ; Patient							^PTG			:	     2		ACCOUNT	
+	 ; FirstName						^PTG			:	     3		ACCOUNT	
+	 ; LastName							^PTG			:	     4		ACCOUNT	
+	 ; Street							^PTG			:	     5		ACCOUNT
+	 ; City								^PTG			:	     6		ACCOUNT		
+	 ; State							^PTG			:	     7		ACCOUNT	
+	 ; Zip								^PTG			:	     8		ACCOUNT	
+	;
+	Q
+OnAfterGet(data)
+	;ZK @data@("ReportBatches")
+	Q
 
+```
 ### TK-POP
 
 #### Pop-Up Menus and Message Boxes
