@@ -18,7 +18,7 @@ Map
 	 ; -------------------				------		---------  -----	------		------		------	
 	 ; Account							^PTG			:	     1		ACCOUNT
 	 ; Patient							^PTG			:	     2		ACCOUNT	
-	 ; FirstName						^PTG			:	     3		ACCOUNT	
+	 ; FirstName	 					^PTG			:	     3		ACCOUNT	
 	 ; LastName							^PTG			:	     4		ACCOUNT	
 	 ; Street							^PTG			:	     5		ACCOUNT
 	 ; City								^PTG			:	     6		ACCOUNT		
